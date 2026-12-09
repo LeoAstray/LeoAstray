@@ -4,11 +4,11 @@
   <style>
     .amber, .mint, .violet { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .amber { animation: left-beam 4.8s steps(1, end) both; }
-      .mint { animation: middle-beam 4.8s steps(1, end) both; }
-      .violet { animation: right-beam 4.8s steps(1, end) both; }
-      .lamp { animation: lantern 4.8s steps(1, end) both; }
-      .crab { animation: scuttle 4.8s steps(1, end) both; }
+      .amber { animation: left-beam 6s steps(1, end) infinite; }
+      .mint { animation: middle-beam 6s steps(1, end) infinite; }
+      .violet { animation: right-beam 6s steps(1, end) infinite; }
+      .lamp { animation: lantern 6s steps(1, end) infinite; }
+      .crab { animation: scuttle 6s steps(1, end) infinite; }
     }
     @keyframes left-beam {
       0% { opacity: 0; } 6% { opacity: .63; } 31%, 100% { opacity: 0; }
@@ -26,7 +26,10 @@
       0%, 57% { transform: translateX(0); }
       63% { transform: translateX(1px); }
       69% { transform: translateX(2px); }
-      75%, 100% { transform: translateX(3px); }
+      75% { transform: translateX(3px); }
+      84% { transform: translateX(2px); }
+      90% { transform: translateX(1px); }
+      96%, 100% { transform: translateX(0); }
     }
   </style>
 

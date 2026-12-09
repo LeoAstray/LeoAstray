@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="34" viewBox="0 0 205 34" role="img" aria-label="Explorar la guía">
+  <path d="M4 1h197v3h3v26h-3v3H4v-3H1V4h3z" fill="#13243a" stroke="#82ffdb" stroke-width="1.5" shape-rendering="crispEdges"/>
+  <path d="M1 3h5v1h2V3h5v1h2v9H9v1H6v-1H0V4h1zM2 5v6h4v1h1V6H6V5zm8 0v1H9v6h1v-1h3V5z" transform="translate(12 10)" fill="#82ffdb" fill-rule="evenodd" shape-rendering="crispEdges"/>
+  <text x="37" y="17" dominant-baseline="central" fill="#f3f8fa" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">Explorar la guía</text>
+  <path d="M1 4h7v2H1zm5-4h2v4H6zm2 2h2v6H8zm-2 4h2v4H6z" transform="translate(179 12)" fill="#82ffdb" shape-rendering="crispEdges"/>
+</svg>

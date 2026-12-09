@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="34" viewBox="0 0 144 34" role="img" aria-label="LinkedIn">
+  <path d="M4 1h136v3h3v26h-3v3H4v-3H1V4h3z" fill="#13243a" stroke="#ffe487" stroke-width="1.5" shape-rendering="crispEdges"/>
+  <path d="M6 3h4v2h2v3h-2v3h2v2H4v-2h2V8H4V5h2zM7 1h2v2H7zM1 4h3v1H1zM12 4h3v1h-3z" transform="translate(12 10)" fill="#ffe487" fill-rule="evenodd" shape-rendering="crispEdges"/>
+  <text x="37" y="17" dominant-baseline="central" fill="#f3f8fa" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">LinkedIn</text>
+  <path d="M1 4h7v2H1zm5-4h2v4H6zm2 2h2v6H8zm-2 4h2v4H6z" transform="translate(118 12)" fill="#ffe487" shape-rendering="crispEdges"/>
+</svg>

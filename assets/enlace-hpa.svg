@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="34" viewBox="0 0 205 34" role="img" aria-label="Ver proyecto HPA">
+  <path d="M4 1h197v3h3v26h-3v3H4v-3H1V4h3z" fill="#13243a" stroke="#eab3ff" stroke-width="1.5" shape-rendering="crispEdges"/>
+  <path d="M0 4h2V2h5v2h6v2h2v7h-2v1H0zm2 3v5h11V7z" transform="translate(12 10)" fill="#eab3ff" fill-rule="evenodd" shape-rendering="crispEdges"/>
+  <text x="37" y="17" dominant-baseline="central" fill="#f3f8fa" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">Ver proyecto HPA</text>
+  <path d="M1 4h7v2H1zm5-4h2v4H6zm2 2h2v6H8zm-2 4h2v4H6z" transform="translate(179 12)" fill="#eab3ff" shape-rendering="crispEdges"/>
+</svg>
