@@ -1,6 +1,6 @@
 # Hola, soy Leo Astray Villanueva 👋
 
-<img align="right" src="assets/torre-de-hercules.svg" alt="Torre de Hércules en pixel art, con una luz que cambia de color y un cangrejo en la orilla" width="168" height="144">
+<img align="right" src="assets/torre-de-hercules-bucle.svg" alt="Torre de Hércules en pixel art, con una luz que cambia de color y un cangrejo en la orilla" width="168" height="144">
 
 Estoy profundizando en el desarrollo backend con Java. Mis proyectos de Spring Boot incluyen APIs REST, persistencia con Spring Data JPA y pruebas. También comparto lo que aprendo en una guía interactiva en español que explica cómo construir una API desde cero.
 
